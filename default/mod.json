@@ -1,17 +1,24 @@
 {
-	"geode": "{{ geode }}",
+	"geode": "5.0.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
+	"id": "makmakikk.blockkick",
+	"name": "blockkick",
+	"version": "v0.0.1",
+	"developer": "makmakikk",
+	"description": "controllable cube in levels",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
+	}, 
+	"settings": {
+	"blockkick": {
+		"type":"bool",
+		"name": "blockkick",
+			"default":false
+		}
 	}
 }
